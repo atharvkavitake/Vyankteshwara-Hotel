@@ -1,26 +1,119 @@
 @import "tailwindcss";
 
+@theme {
+  --color-maroon: #7B1113;
+  --color-maroon-light: #9c1f22;
+  --color-maroon-dark: #5a0c0e;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e5c158;
+  --color-gold-dark: #b89326;
+  --color-cream: #FDFBF7;
+  --color-cream-dark: #F5EFEB;
+  --color-dark-gray: #1A1A1A;
+  
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-poppins), system-ui, -apple-system, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FDFBF7;
+  --foreground: #1A1A1A;
+  --color-maroon: #7B1113;
+  --color-maroon-light: #9c1f22;
+  --color-maroon-dark: #5a0c0e;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e5c158;
+  --color-gold-dark: #b89326;
+  --color-cream: #FDFBF7;
+  --color-cream-dark: #F5EFEB;
+  --color-dark-gray: #1A1A1A;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0f172a;
+  --foreground: #f8fafc;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+html[data-theme='dark'] [class*="bg-cream"] {
+  background-color: #0f172a !important;
+}
+
+html[data-theme='dark'] .bg-cream-dark {
+  background-color: #111827 !important;
+}
+
+html[data-theme='dark'] .bg-cream-dark\/50 {
+  background-color: rgba(17, 24, 39, 0.5) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray\/90 {
+  color: rgba(248, 250, 252, 0.9) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray\/80 {
+  color: rgba(248, 250, 252, 0.8) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray\/70 {
+  color: rgba(248, 250, 252, 0.7) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray\/60 {
+  color: rgba(248, 250, 252, 0.6) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray\/20 {
+  color: rgba(248, 250, 252, 0.2) !important;
+}
+
+html[data-theme='dark'] .text-dark-gray {
+  color: #f8fafc !important;
+}
+
+html[data-theme='dark'] .border-gold\/10 {
+  border-color: rgba(212, 175, 55, 0.15) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #7B1113;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Custom Utilities */
+.glass-card {
+  background: rgba(253, 251, 247, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-nav {
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5E1A4 0%, #D4AF37 50%, #B38915 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
