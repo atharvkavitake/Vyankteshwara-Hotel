@@ -1,36 +1,178 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ Vyankteshwara's Hotel Website
 
-## Getting Started
+A modern, responsive, and visually appealing hotel website developed for **Vyankteshwara's Hotel**. The website showcases the hotel's rooms, restaurant, amenities, gallery, and contact information while providing visitors with an engaging browsing experience.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🌐 Live Demo
+
+🔗 **Website:** https://vyankteshwaras-hotel.pages.dev/
+
+---
+
+## 📖 Overview
+
+This project is a responsive frontend website developed to establish an online presence for **Vyankteshwara's Hotel**.
+
+The website focuses on delivering a clean, modern, and user-friendly experience across all devices while presenting the hotel's services, accommodation, dining, and contact information.
+
+---
+
+## ✨ Features
+
+### 🏠 Homepage
+- Attractive Hero Section
+- Responsive Navigation Bar
+- Call-to-Action Buttons
+
+### 🏨 Hotel Information
+- About Hotel
+- Hotel Facilities
+- Why Choose Us Section
+
+### 🛏️ Accommodation
+- Room Information
+- Amenities
+- Pricing Section
+
+### 🍽️ Restaurant
+- Pure Vegetarian Dining
+- Food Showcase
+- Restaurant Information
+
+### 📍 Contact
+- Contact Information
+- Google Maps Integration
+- Inquiry Form
+
+### 📱 User Experience
+- Fully Responsive Design
+- Smooth Scrolling
+- Mobile Friendly Layout
+- Modern Animations
+- Fast Loading Pages
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology | Purpose |
+|-----------|------------|---------|
+| Frontend | HTML5 | Website Structure |
+| Frontend | CSS3 | Styling & Layout |
+| Frontend | JavaScript | Interactive Functionality |
+| CSS Framework | Tailwind CSS | Responsive UI Design |
+| Icons | Font Awesome | User Interface Icons |
+| Fonts | Google Fonts | Typography |
+| Deployment | Cloudflare Pages | Website Hosting |
+| Version Control | Git | Source Code Management |
+| Code Hosting | GitHub | Repository Hosting |
+| Code Editor | Visual Studio Code | Development |
+
+---
+
+## 📂 Project Structure
+
+```text
+Hotel-Website/
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── fonts/
+│
+├── index.html
+├── README.md
+└── favicon.ico
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Folder Description
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Folder/File | Description |
+|-------------|-------------|
+| **assets/** | Contains CSS, JavaScript, images, fonts, and other static resources. |
+| **assets/css/** | Stylesheets for the website. |
+| **assets/js/** | JavaScript files for interactive features. |
+| **assets/images/** | Website images and graphics. |
+| **index.html** | Main entry point of the website. |
+| **README.md** | Project documentation. |
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Prerequisites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Modern Web Browser
+- Visual Studio Code (Recommended)
 
-## Deploy on Vercel
+### Run Locally
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone the repository
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+git clone https://github.com/YOUR_USERNAME/REPOSITORY_NAME.git
+```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Install the **Live Server** extension (recommended).
+
+4. Right-click on **index.html**.
+
+5. Click **Open with Live Server**.
+
+Alternatively, you can simply open **index.html** directly in your browser.
+
+---
+
+## 🌍 Deployment
+
+This website is deployed using **Cloudflare Pages**.
+
+**Live Website**
+
+https://vyankteshwaras-hotel.pages.dev/
+
+---
+
+## 🎯 Highlights
+
+- ✅ Modern User Interface
+- ✅ Fully Responsive Design
+- ✅ SEO-Friendly Structure
+- ✅ Fast Loading Performance
+- ✅ Clean Folder Structure
+- ✅ Mobile Optimized
+- ✅ Cloudflare Pages Deployment
+
+---
+
+## 🚀 Future Enhancements
+
+- Online Table Reservation
+- Room Booking System
+- Customer Reviews
+- Gallery Slider
+- Admin Dashboard
+- CMS Integration
+- Online Payment Gateway
+
+---
+
+## 👨‍💻 Author
+
+**Atharv Kavitake**
+
+🎓 B.Tech – Artificial Intelligence & Data Science
+
+Government College of Engineering, Kolhapur
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
